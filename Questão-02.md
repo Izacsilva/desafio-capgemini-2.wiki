@@ -32,7 +32,7 @@ function qtdePares(lista, x) {
 
     qtde = lista.length;
     
-   // interando nos elementos da lista e escolhendo os pares.
+   // Interando nos elementos da lista e escolhendo os pares.
    for (let i = 0; i < qtde; i++) {     
        
        for (let j = i+1; j < qtde; j++) {
@@ -47,7 +47,7 @@ function qtdePares(lista, x) {
    
 }
 
-// No mesmo documento um evento que coleta o valor dos input e uma função que imprime um elemento no corpo do html.
+// No mesmo documento um evento que coleta o valor dos inputs e uma função que imprime um elemento no corpo do html.
 
 print(mediana) {...}
 
