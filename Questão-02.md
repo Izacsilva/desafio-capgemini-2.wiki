@@ -48,3 +48,8 @@ function qtdePares(lista, x) {
 }
 
 ```
+
+
+// No mesmo documento um evento que coleta o valor dos input e uma função que imprime um elemento no corpo do html.
+
+print(mediana) {...}
