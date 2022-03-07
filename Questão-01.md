@@ -21,7 +21,7 @@ arr = [9, 2, 1, 4, 6]
 
 ```javascript
 
-// Recebemos como argumento na nossa função um array, que obtemos através dos input(entrada de dados) no html.
+// Recebemos como argumento na nossa função um array, que obtemos através do input(entrada de dados) no html.
 
 function encontraMediana(arr) {
 
@@ -30,7 +30,7 @@ function encontraMediana(arr) {
     
     let meio = Math.floor(lista.length / 2);
     
-// Para encontrar a mediana vamos verificar se ela o resto da divsão é diferente de zero.
+// Para encontrar a mediana vamos verificar se o resto da divisão é diferente de zero.
 // Também temos um método no nosso objeto teste() para testar se o valor é ímpar.
 
     let mediana = lista.length % 2 !== 0 ? lista[meio] : (lista[meio - 1] + lista[meio]) / 2;
@@ -39,7 +39,7 @@ function encontraMediana(arr) {
 
 }
 
-// No mesmo documento um evento que coleta o valor dos input e uma função que imprime um elemento no corpo do html.
+// No mesmo documento um evento que coleta o valor do input e uma função que imprime um elemento no corpo do html.
 
 print(mediana) {...}
 
