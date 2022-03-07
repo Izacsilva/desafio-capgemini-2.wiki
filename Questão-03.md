@@ -37,6 +37,8 @@ a
 ```
 > O resultado é obtido ao mostrar os caracteres de cada coluna, com um espaço entre as colunas de texto. A mensagem encriptada é obtida ao mostrar os caracteres de cada linha com um espaço entre as colunas.
 
+## 📝 Solução
+
 ```javascript
 
 function Encrypt(string) {
