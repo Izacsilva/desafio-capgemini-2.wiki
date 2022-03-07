@@ -21,3 +21,30 @@ n = [1, 5, 3, 4, 2]
 **Explicação:**
 
 Existem 3 pares de inteiros no vetor com uma diferença de **2**: `[5, 3], [4, 2] e [3, 1].`
+
+## 📝 Solução
+
+```javascript
+
+
+function qtdePares(lista, x) {
+    quantosPares = 0;
+
+    qtde = lista.length;
+    
+   // interando nos elementos da lista e escolhendo os pares.
+   for (let i = 0; i < qtde; i++) {     
+       
+       for (let j = i+1; j < qtde; j++) {
+           if (lista[i] - lista[j] == x || lista[j] - lista[i] == x ) {
+            quantosPares++;
+           }
+       }
+
+   }
+
+   return quantosPares;
+   
+}
+
+```
