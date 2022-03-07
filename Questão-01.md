@@ -25,13 +25,13 @@ arr = [9, 2, 1, 4, 6]
 
 function encontraMediana(arr) {
 
- // usamos o método sort() para ordenar os números e os argumentos no sort() para garantir uma ordem perfeita.
+ // Usamos o método sort() para ordenar os números e os argumentos no sort() para garantir uma ordem perfeita.
     let lista = arr.sort((a, b) => a - b);
     
     let meio = Math.floor(lista.length / 2);
     
 // Para encontrar a mediana vamos verificar se ela o resto da divsão é diferente de zero.
-// Também temos um médoto no nosso objeto teste() para testar se o valor é ímpar.
+// Também temos um método no nosso objeto teste() para testar se o valor é ímpar.
 
     let mediana = lista.length % 2 !== 0 ? lista[meio] : (lista[meio - 1] + lista[meio]) / 2;
 
